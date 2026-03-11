@@ -4,8 +4,6 @@ services:
     image: shridh0r/whatomate:latest
     container_name: whatomate_app
     restart: unless-stopped
-    ports:
-      - "8080:8080"
     networks:
       - whatomate
     depends_on:
